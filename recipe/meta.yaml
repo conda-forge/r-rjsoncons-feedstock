@@ -3,7 +3,7 @@
 
 package:
   name: r-rjsoncons
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ac63edf2be9b9857fc28c1dfa6a21899dbddd2cf70d655f9d86f15a9c4f3554d
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
